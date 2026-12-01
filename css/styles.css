@@ -43,7 +43,7 @@ body {
   display: grid;
   grid-template-columns: 1fr;
   min-height: 100vh;
-  gap: none;
+  gap: 0;
 }
 
 a {
@@ -55,7 +55,7 @@ article img {
     height: auto;
 }
 
-p {color: var(--primary-color);font-family: DM Sans, system-ui, sans-serif; line-height: 1,5; max-width: 65ch; margin-left: 2rem;}
+p {color: var(--primary-color);font-family: DM Sans, system-ui, sans-serif; line-height: 1.5; max-width: 65ch; margin-left: 2rem;}
 h1 {color: var(--primary-color);font-family: DM Sans, system-ui, sans-serif; line-height: 1.2; margin-left: 2rem; margin-top: var(--medium-margin);}
 h2 {color: var(--primary-color);font-family: Aboreto, system-ui, sans-serif; line-height: 1.2; font-size: 1.8rem; max-width: 65ch; margin-left: 2rem; text-decoration: none;}
 
@@ -119,6 +119,15 @@ a.logo{
     font-family: DM Sans, system-ui, sans-serif;
 }
 
+.cart {
+    color: var(--background-color);
+    text-decoration: none;
+    border: 1px solid #f6f3ea;
+    border-radius: 5px;
+    padding: 0.3rem;
+    font-family: DM Sans, system-ui, sans-serif;
+}
+
 .aside {
     padding: var(--small-padding);
 }
@@ -142,17 +151,13 @@ a.logo{
     p {color: var(--light-color)}
 }
 
-.herotext button {
+.herotext .cta {
     background-color: var(--accent-color);
-    border: none;
     padding: 0.5rem;
-    margin-left: var(--medium-margin);
     border-radius: 6px;
-    a {
-        text-decoration: none; 
-        font-family: DM Sans, system-ui, sans-serif;
-        font-size: 1.2rem;
-    }
+    font-family: DM Sans, system-ui, sans-serif;
+    font-size: 1.2rem;
+    font-weight: 500;
     &:hover {
         background-color: var(--light-color);
     }
@@ -212,7 +217,7 @@ footer {
 }
 
 footer {
-    h3 {
+    .footerlogo {
         font-family: Aboreto;
         color: var(--light-color);
         font-size: 1.3rem;
@@ -228,10 +233,8 @@ footer {
 @media (min-width: 767px) {
     nav {
     flex-direction: row;
-    flex-wrap: none;
     justify-content: space-between;
     }
-    .heroimage
 }
 
 form {
