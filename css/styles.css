@@ -198,9 +198,10 @@ p a .paragraphlink {
     flex-wrap: wrap;
 }
 
-article img {
+div .card img {
     border-radius: 12px;
     justify-content: center;
+    width: 100%;
 }
 
 .card{
