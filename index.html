@@ -1,5 +1,8 @@
+<!-- fixed nesting for all pages using format document -->
+
 <!DOCTYPE html>
 <html lang="en">
+<!-- head of document -->
 
 <head>
     <meta charset="UTF-8">
@@ -19,7 +22,7 @@
     </style>
     <link rel="stylesheet" href="css/styles.css">
     <link rel="canonical" href="https://liu00761.github.io/week-10-mtm1511">
-
+    <!-- florist schema for json data -->
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -38,7 +41,9 @@
 </head>
 
 <body>
+    <!-- skip link -->
     <a href="#indexmain" class="visually-hidden">Skip to main content</a>
+    <!-- header -->
     <header class="homepage">
         <nav>
             <a class="logo" href="index.html">Moon and Marigold</a>
@@ -52,6 +57,7 @@
         </nav>
     </header>
     <main id="indexmain">
+        <!-- hero image/banner with CTA -->
         <section class="hero">
             <picture class="heroimage">
                 <source media="(min-width:767px)" srcset="images/hero-desktop.jpeg">
@@ -65,11 +71,13 @@
                 <p><a class="cta" href="featured.html">Shop Now</a></p>
             </div>
         </section>
+        <!-- small section of text welcoming users to website -->
         <section class="aside">
             <h1>Moon and Marigold</h1>
             <p>Browse our <a href="all-products.html" class="paragraphlink"> full collection</a> or place a custom order
                 through our <a href="contact.html" class="paragraphlink">contact form</a>.</p>
         </section>
+        <!-- collection of cards with products from the featured section -->
         <section class="featured">
             <a href="featured.html">
                 <h2 class="productype">Featured</h2>
@@ -99,6 +107,7 @@
                 </div>
             </div>
         </section>
+        <!-- collection of cards from hte horoscope section -->
         <section class="horoscope">
             <h2 class="productype">Horoscope Collection</h2>
             <div class="carousel">
@@ -129,6 +138,7 @@
             </div>
         </section>
     </main>
+    <!-- page footer -->
     <footer>
         <div class="footertext">
             <p class="footerlogo">Moon and Marigold</p>
